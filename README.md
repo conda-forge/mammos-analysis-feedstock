@@ -7,14 +7,11 @@ Home: https://mammos-project.github.io
 
 Package license: MIT
 
-Summary: Analysis functionality package.
+Summary: Kuz'min model for temperature-dependent magnetic properties; analysis of hysteresis loops.
 
 Development: https://github.com/mammos-project/mammos-analysis
 
 Documentation: https://mammos-project.github.io/mammos
-
-`mammos-analysis` defines analysis and post processing tools for micromagnetic properties estimation.
-
 
 Current build status
 ====================
@@ -194,6 +191,7 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
+* [@adamsmp92](https://github.com/adamsmp92/)
 * [@andrea-petrocchi](https://github.com/andrea-petrocchi/)
 * [@fangohr](https://github.com/fangohr/)
 * [@lang-m](https://github.com/lang-m/)
